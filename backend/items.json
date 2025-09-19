@@ -1,0 +1,126 @@
+{
+  "items": [
+    [
+      {
+        "id": "001",
+        "image": "/Bluetooth speaker.jpg",
+        "company": "JBL",
+        "item_name": "Flip 6 Portable Bluetooth Speaker",
+        "original_price": 8999,
+        "current_price": 6499,
+        "discount_percentage": 28,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.6,
+          "count": 3200
+        }
+      },
+      {
+        "id": "002",
+        "image": "/Laptop.jpg",
+        "company": "Dell",
+        "item_name": "Inspiron 15 Ryzen 5 Laptop",
+        "original_price": 62990,
+        "current_price": 52990,
+        "discount_percentage": 16,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.4,
+          "count": 870
+        }
+      },
+      {
+        "id": "003",
+        "image": "/Mirrorless camera.jpg",
+        "company": "Sony",
+        "item_name": "Alpha ZV-E10 Mirrorless Camera",
+        "original_price": 75990,
+        "current_price": 68990,
+        "discount_percentage": 9,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.7,
+          "count": 620
+        }
+      },
+      {
+        "id": "004",
+        "image": "/Smart TV.jpg",
+        "company": "Samsung",
+        "item_name": "55-inch Crystal 4K UHD Smart TV",
+        "original_price": 65990,
+        "current_price": 49990,
+        "discount_percentage": 24,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.5,
+          "count": 1500
+        }
+      },
+      {
+        "id": "005",
+        "image": "/smartphone.jpg",
+        "company": "Apple",
+        "item_name": "iPhone 14 128GB",
+        "original_price": 79900,
+        "current_price": 68900,
+        "discount_percentage": 14,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.8,
+          "count": 9400
+        }
+      },
+      {
+        "id": "006",
+        "image": "/Smartwatch.jpg",
+        "company": "Apple",
+        "item_name": "Watch Series 9 GPS 45mm",
+        "original_price": 41900,
+        "current_price": 38900,
+        "discount_percentage": 7,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.6,
+          "count": 2500
+        }
+      },
+      {
+        "id": "007",
+        "image": "/Tablet.jpg",
+        "company": "Samsung",
+        "item_name": "Galaxy Tab S9 11-inch",
+        "original_price": 72999,
+        "current_price": 64999,
+        "discount_percentage": 11,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.5,
+          "count": 1300
+        }
+      },
+      {
+        "id": "008",
+        "image": "/Wireless headphones.jpg",
+        "company": "Sony",
+        "item_name": "WH- Wireless Headphones",
+        "original_price": 34990,
+        "current_price": 28990,
+        "discount_percentage": 17,
+        "return_period": 14,
+        "delivery_date": "30 Sep 2025",
+        "rating": {
+          "stars": 4.7,
+          "count": 5600
+        }
+      }
+    ]
+  ]
+}
